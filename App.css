@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Poppins:wght@400;500;600&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fffafb;
+  color: #4a2338;
+}
+
+/* Titres et logo */
+.titre,
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+.titre em {
+  font-weight: 500;
+  color: #a8366a;
+}
+
+.texte {
+  color: #6d4a5c;
+}
+
+/* Barre de navigation */
+.barre {
+  background-color: #ffffff;
+  border-bottom: 1px solid #f6dce5;
+}
+
+.barre .logo {
+  font-size: 1.6rem;
+  color: #4a2338;
+}
+
+.barre .lien {
+  color: #4a2338;
+}
+
+.barre .lien:hover,
+.barre .lien.actif {
+  color: #a8366a;
+}
+
+/* Section principale */
+.hero {
+  background-color: #fde8ee;
+}
+
+.etiquette {
+  display: inline-block;
+  padding: 7px 18px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  color: #a8366a;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* On remplace les couleurs du bouton Bootstrap */
+.bouton {
+  --bs-btn-bg: #a8366a;
+  --bs-btn-border-color: #a8366a;
+  --bs-btn-hover-bg: #7d2450;
+  --bs-btn-hover-border-color: #7d2450;
+  --bs-btn-active-bg: #7d2450;
+  --bs-btn-active-border-color: #7d2450;
+  --bs-btn-border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 10px 24px rgba(168, 54, 106, 0.28);
+}
+
+/* Cartes */
+.carte {
+  border-radius: 26px;
+  box-shadow: 0 12px 34px rgba(168, 54, 106, 0.1);
+  transition: transform 0.2s;
+}
+
+.carte:hover {
+  transform: translateY(-6px);
+}
+
+.icone {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+}
+
+.rose { background-color: #fde8ee; }
+.lavande { background-color: #eee5fa; }
+.miel { background-color: #fff1d3; }
+
+/* Pied de page */
+.pied {
+  background-color: #4a2338;
+  color: #f9cfdc;
+}
+
+.pied .logo {
+  font-size: 1.4rem;
+}
